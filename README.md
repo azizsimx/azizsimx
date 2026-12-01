@@ -228,14 +228,15 @@ flowchart LR
 
 <p><i>Open to research collaborations and discussions on computational biophysical chemistry,<br/>amyloid aggregation, enhanced sampling and ML for molecular systems.</i></p>
 
-<a href="mailto:abdulazizcaluniv@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://azizsimx.github.io/"><img src="https://img.shields.io/badge/Website-2575FC?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
-<a href="https://scholar.google.com/citations?user=kKbvQUEAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
-<a href="https://orcid.org/0009-0007-1778-5261"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-<br/>
-<a href="https://www.researchgate.net/profile/Abdul-Mandal"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
-<a href="https://www.linkedin.com/in/abdul-aziz-mandal-804a48206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/abdulazizmandal/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<p>
+  <a href="mailto:abdulazizcaluniv@gmail.com" title="Email — abdulazizcaluniv@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="34"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://azizsimx.github.io/" title="Website — azizsimx.github.io"><img src="https://api.iconify.design/mdi/earth.svg?color=%237C3AED&width=41&height=41" alt="Website" width="41" height="41"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://scholar.google.com/citations?user=kKbvQUEAAAAJ&hl=en" title="Google Scholar"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar" height="34"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0007-1778-5261" title="ORCID — 0009-0007-1778-5261"><img src="https://cdn.simpleicons.org/orcid/A6CE39" alt="ORCID" height="34"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.researchgate.net/profile/Abdul-Mandal" title="ResearchGate"><img src="https://cdn.simpleicons.org/researchgate/00CCBB" alt="ResearchGate" height="34"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdul-aziz-mandal-804a48206" title="LinkedIn"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="34"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/abdulazizmandal/" title="X — @abdulazizmandal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="34"></picture></a>
+</p>
 
 </div>
 
