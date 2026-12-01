@@ -6,12 +6,6 @@
   <img alt="Abdul Aziz Mandal, Computational (Bio)Physical Chemistry: animated banner, a molecule morphing into a network" src="assets/banner-light.svg" width="100%">
 </picture>
 
-## 🤝 Connect
-
-<div align="center">
-
-<p><i>Open to research collaborations and discussions on computational biophysical chemistry,<br/>amyloid aggregation, enhanced sampling and ML for molecular systems.</i></p>
-
 <p>
   <a href="mailto:abdulazizcaluniv@gmail.com" title="Email — abdulazizcaluniv@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://azizsimx.github.io/" title="Website — azizsimx.github.io"><img src="https://api.iconify.design/mdi/earth.svg?color=%237C3AED&width=41&height=41" alt="Website" width="41" height="41"></a>&nbsp;&nbsp;&nbsp;
@@ -21,8 +15,6 @@
   <a href="https://www.linkedin.com/in/abdul-aziz-mandal-804a48206" title="LinkedIn"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/abdulazizmandal/" title="X — @abdulazizmandal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="34"></picture></a>
 </p>
-
-</div>
 
 <p>
   <img src="https://img.shields.io/badge/PhD%20Fellow-SNBNCBS%2C%20Kolkata-6A11CB?style=flat-square&labelColor=1E1B4B" alt="Senior Research Fellow at SNBNCBS" />
