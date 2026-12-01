@@ -109,20 +109,20 @@ flowchart LR
     F -. insight .-> C
 ```
 
+
 <!-- ═══════════════════════════════  PUBLICATIONS  ═══════════════════════════════ -->
 
 ## 📄 Publications
 
 <!-- PUBLICATIONS:START -->
-<p align="left"><img src="https://img.shields.io/badge/Publications-1-6A11CB?style=for-the-badge&labelColor=1E1B4B" alt="Publications: 1" /> <img src="https://img.shields.io/badge/Citations-0-16A34A?style=for-the-badge&labelColor=1E1B4B" alt="Citations: 0" /> <a href="https://orcid.org/0009-0007-1778-5261"><img src="https://img.shields.io/badge/Auto--synced_from_ORCID-A6CE39?style=for-the-badge&labelColor=1E1B4B&logo=orcid&logoColor=white" alt="Auto-synced from ORCID" /></a></p>
+<p align="left"><img src="https://img.shields.io/badge/Publications-1-C4B5FD?style=for-the-badge&labelColor=4C1D95" alt="Publications: 1" /> <img src="https://img.shields.io/badge/Citations-0-99F6E4?style=for-the-badge&labelColor=134E4A" alt="Citations: 0" /> <a href="https://orcid.org/0009-0007-1778-5261"><img src="https://img.shields.io/badge/Auto--synced_from_ORCID-D9F99D?style=for-the-badge&labelColor=3F6212&logo=orcid&logoColor=white" alt="Auto-synced from ORCID" /></a></p>
 
-> <img src="https://img.shields.io/badge/No.-01-6A11CB?style=for-the-badge&labelColor=1E1B4B" alt="No.: 01" /><br/>
+> <img src="https://img.shields.io/badge/No.-01-C4B5FD?style=for-the-badge&labelColor=4C1D95" alt="No.: 01" /><br/>
 > **Mechanistic Role of Different Functional Groups in Inhibiting Tryptophan Self-Assembly: Comparison between Aromatic and Nonaromatic Hydroxyl Moiety-Rich Chemical Compounds**<br/>
 > **Abdul Aziz Mandal**, Sudipta Mitra, Suman Chakrabarty, Ranjit Biswas\*<br/>
 > *The Journal of Physical Chemistry B* **2026**, 130 (35), 8794–8804<br/>
-> <img src="https://img.shields.io/badge/Journal_Article-8E2DE2?style=flat-square&labelColor=1E1B4B" alt="Journal Article" /> <img src="https://img.shields.io/badge/%E2%98%85_First_Author-F59E0B?style=flat-square&labelColor=1E1B4B" alt="★ First Author" /> <img src="https://img.shields.io/badge/Year-2026-E11D48?style=flat-square&labelColor=1E1B4B" alt="Year: 2026" /> <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/DOI-10.1021%2Facs.jpcb.6c03238-2575FC?style=flat-square&labelColor=1E1B4B&logo=doi&logoColor=white" alt="DOI: 10.1021/acs.jpcb.6c03238" /></a> <img src="https://img.shields.io/badge/Citations-0-16A34A?style=flat-square&labelColor=1E1B4B" alt="Citations: 0" />
+> <img src="https://img.shields.io/badge/Journal_Article-DDD6FE?style=flat-square" alt="Journal Article" /> <img src="https://img.shields.io/badge/%E2%98%85_First_Author-FDE68A?style=flat-square" alt="★ First Author" /> <img src="https://img.shields.io/badge/Year-2026-FBCFE8?style=flat-square&labelColor=831843" alt="Year: 2026" /> <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/DOI-10.1021%2Facs.jpcb.6c03238-BFDBFE?style=flat-square&labelColor=1E3A8A&logo=doi&logoColor=white" alt="DOI: 10.1021/acs.jpcb.6c03238" /></a> <img src="https://img.shields.io/badge/Citations-0-99F6E4?style=flat-square&labelColor=134E4A" alt="Citations: 0" />
 <!-- PUBLICATIONS:END -->
-
 
 
 ### 🎤 Talks & Posters
