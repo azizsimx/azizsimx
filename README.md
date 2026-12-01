@@ -111,13 +111,315 @@ flowchart LR
 
 <!-- ═══════════════════════════════  PUBLICATIONS  ═══════════════════════════════ -->
 
-## 📄 Publications
+# =============================================================================
+#  Auto-updating Publications for your GitHub profile README
+#  ONE FILE: save it in your AzizSimX repo as  .github/workflows/publications.yml
+#
+#  • Every day it reads your ORCID record, adds details from Crossref
+#    (authors, volume, pages, citations) and rewrites the Publications
+#    section of README.md as a numbered, colourful list.
+#  • First run: it finds your "## 📄 Publications" heading and replaces the
+#    hand-written entries under it automatically. Nothing to paste.
+#  • Settings (ORCID iD, numbering, colours, corresponding authors) are in
+#    the "SETTINGS" block below.
+#
+#  One-time setup: repo Settings → Actions → General → Workflow permissions
+#  → "Read and write permissions" → Save. Then Actions tab →
+#  "Update publications" → "Run workflow".
+# =============================================================================
+name: Update publications
 
-> **Mechanistic Role of Different Functional Groups in Inhibiting Tryptophan Self-Assembly: Comparison between Aromatic and Nonaromatic Hydroxyl Moiety-Rich Chemical Compounds**<br/>
-> **Abdul Aziz Mandal**, Sudipta Mitra, Suman Chakrabarty, Ranjit Biswas\*<br/>
-> *The Journal of Physical Chemistry B* **2026**, 130 (35), 8794–8804<br/>
-> <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/DOI-10.1021%2Facs.jpcb.6c03238-2575FC?style=flat-square&labelColor=1E1B4B" alt="DOI" /></a>
+on:
+  schedule:
+    - cron: "17 1 * * *"      # every day at 06:47 IST
+  workflow_dispatch:           # adds a "Run workflow" button in the Actions tab
 
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch publications from ORCID and rewrite README
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import sys
+          import urllib.parse
+          import urllib.request
+
+          # ============================ SETTINGS — edit these ============================
+          ORCID_ID = "0009-0007-1778-5261"
+          ME = "Abdul Aziz Mandal"                     # bolded in every author list
+          README = "README.md"
+
+          # Corresponding authors (Crossref doesn't record them) → get a * after their name.
+          # Key = DOI (lowercase), value = list of names exactly as they appear.
+          CORRESPONDING = {
+              "10.1021/acs.jpcb.6c03238": ["Ranjit Biswas"],
+          }
+
+          # DOIs you never want listed (e.g. a duplicate or a correction notice).
+          EXCLUDE_DOIS = []
+
+          # Numbering: "top" → newest paper is 1. "bottom" → oldest paper is 1
+          # (newest gets the highest number, so old numbers never change).
+          NUMBERING = "top"
+
+          # Colours (hex, no #). Matches the purple/blue gradient used in the README.
+          C = {
+              "label":    "1E1B4B",   # dark left half of every badge
+              "number":   "6A11CB",
+              "journal":  "8E2DE2",
+              "preprint": "F97316",
+              "conf":     "0EA5E9",
+              "other":    "64748B",
+              "year":     "E11D48",
+              "doi":      "2575FC",
+              "cites":    "16A34A",
+              "first":    "F59E0B",
+          }
+          # ==============================================================================
+
+          UA = {"User-Agent": f"readme-publications-bot (https://orcid.org/{ORCID_ID})",
+                "Accept": "application/json"}
+          FIXTURES = os.environ.get("PUBS_FIXTURES")   # local test data folder (testing only)
+
+
+          def get_json(url):
+              if FIXTURES:  # offline testing: read <folder>/<sanitised url>.json
+                  name = re.sub(r"[^A-Za-z0-9]+", "_", url)[-120:] + ".json"
+                  path = os.path.join(FIXTURES, name)
+                  if not os.path.exists(path):
+                      raise OSError(f"no fixture {name}")
+                  with open(path, encoding="utf-8") as f:
+                      return json.load(f)
+              req = urllib.request.Request(url, headers=UA)
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+
+
+          def val(d, *keys):
+              """Safe nested lookup: val(x, 'a', 'b') == x['a']['b'] or None."""
+              for k in keys:
+                  if not isinstance(d, dict) or d.get(k) is None:
+                      return None
+                  d = d[k]
+              return d
+
+
+          def badge(label, message, color, link=None, logo=None, style="flat-square"):
+              def esc(s):
+                  s = str(s).replace("-", "--").replace("_", "__").replace(" ", "_")
+                  return urllib.parse.quote(s, safe="_")
+              path = f"{esc(label)}-{esc(message)}-{color}" if label else f"{esc(message)}-{color}"
+              url = f"https://img.shields.io/badge/{path}?style={style}&labelColor={C['label']}"
+              if logo:
+                  url += f"&logo={logo}&logoColor=white"
+              alt = f"{label}: {message}" if label else str(message)
+              img = f'<img src="{url}" alt="{alt}" />'
+              return f'<a href="{link}">{img}</a>' if link else img
+
+
+          def clean(s):
+              return re.sub(r"\s+", " ", s or "").strip()
+
+
+          # ------------------------------------------------------------------ collect data
+          def orcid_works():
+              data = get_json(f"https://pub.orcid.org/v3.0/{ORCID_ID}/works")
+              works = []
+              for group in data.get("group", []):
+                  summary = (group.get("work-summary") or [{}])[0]
+                  ids = val(group, "external-ids", "external-id") or []
+                  doi = next((i.get("external-id-value") for i in ids
+                              if (i.get("external-id-type") or "").lower() == "doi"), None)
+                  date = summary.get("publication-date") or {}
+                  works.append({
+                      "doi": doi.lower().replace("https://doi.org/", "") if doi else None,
+                      "title": clean(val(summary, "title", "title", "value")),
+                      "venue": clean(val(summary, "journal-title", "value")),
+                      "type": summary.get("type") or "",
+                      "date": tuple(int(val(date, k, "value") or 0) for k in ("year", "month", "day")),
+                      "url": val(summary, "url", "value"),
+                      "authors": [], "first": False,
+                      "volume": "", "issue": "", "pages": "", "cites": None,
+                  })
+              return works
+
+
+          def add_crossref(w):
+              try:
+                  m = get_json("https://api.crossref.org/works/" + urllib.parse.quote(w["doi"]))["message"]
+              except Exception as e:  # keep the ORCID info if Crossref is unavailable
+                  print(f"  Crossref lookup failed for {w['doi']}: {e}")
+                  return
+              w["title"] = clean((m.get("title") or [w["title"]])[0])
+              w["venue"] = clean((m.get("container-title") or [w["venue"]])[0]) or w["venue"]
+              w["volume"], w["issue"] = m.get("volume", ""), m.get("issue", "")
+              w["pages"] = (m.get("page") or "").replace("-", "–")
+              w["cites"] = m.get("is-referenced-by-count")
+              parts = (val(m, "published", "date-parts") or val(m, "issued", "date-parts") or [[]])[0]
+              if parts and parts[0]:
+                  w["date"] = tuple((list(parts) + [0, 0])[:3])
+              if m.get("type") == "posted-content":
+                  w["type"] = "preprint"
+              authors = m.get("author") or []
+              w["authors"] = [clean(f"{a.get('given', '')} {a.get('family', '')}") or a.get("name", "")
+                              for a in authors]
+              if authors and authors[0].get("sequence") == "first" and is_me(w["authors"][0]):
+                  w["first"] = True
+
+
+          def is_me(name):
+              norm = lambda s: re.sub(r"[^a-z]", "", s.lower())
+              return norm(name) == norm(ME)
+
+
+          # ------------------------------------------------------------------ render
+          TYPE_LABELS = {
+              "journal-article": ("Journal Article", "journal"),
+              "preprint": ("Preprint", "preprint"),
+              "conference-paper": ("Conference Paper", "conf"),
+              "conference-poster": ("Poster", "conf"),
+              "conference-abstract": ("Conference Abstract", "conf"),
+              "book-chapter": ("Book Chapter", "other"),
+              "book": ("Book", "other"),
+              "review": ("Review", "journal"),
+          }
+
+
+          def render_entry(n, w):
+              corr = [c.lower() for c in CORRESPONDING.get(w["doi"] or "", [])]
+              names = []
+              for a in w["authors"]:
+                  star = "\\*" if a.lower() in corr else ""
+                  names.append(f"**{a}**{star}" if is_me(a) else f"{a}{star}")
+              year = w["date"][0] or ""
+
+              cite = f"*{w['venue']}*" if w["venue"] else ""
+              if year:
+                  cite += f" **{year}**"
+              extra = w["volume"] + (f" ({w['issue']})" if w["issue"] else "")
+              if w["pages"]:
+                  extra += (", " if extra else "") + w["pages"]
+              if extra:
+                  cite += f", {extra}"
+
+              kind_label, kind_color = TYPE_LABELS.get(w["type"], (w["type"].replace("-", " ").title() or "Publication", "other"))
+              link = f"https://doi.org/{w['doi']}" if w["doi"] else w["url"]
+              badges = [badge("", kind_label, C[kind_color])]
+              if w["first"]:
+                  badges.append(badge("", "★ First Author", C["first"]))
+              if year:
+                  badges.append(badge("Year", year, C["year"]))
+              if w["doi"]:
+                  badges.append(badge("DOI", w["doi"], C["doi"], link=link, logo="doi"))
+              elif link:
+                  badges.append(badge("", "View", C["doi"], link=link))
+              if w["cites"] is not None:
+                  badges.append(badge("Citations", w["cites"], C["cites"]))
+
+              lines = [badge("No.", f"{n:02d}", C["number"], style="for-the-badge"),
+                       f"**{w['title']}**"]
+              if names:
+                  lines.append(", ".join(names))
+              if cite:
+                  lines.append(cite)
+              lines.append(" ".join(badges))
+              return "\n".join(f"> {line}<br/>" if i < len(lines) - 1 else f"> {line}"
+                               for i, line in enumerate(lines))
+
+
+          def render(works):
+              total_cites = sum(w["cites"] or 0 for w in works)
+              header = " ".join([
+                  badge("Publications", len(works), C["number"], style="for-the-badge"),
+                  badge("Citations", total_cites, C["cites"], style="for-the-badge"),
+                  badge("", "Auto-synced from ORCID", "A6CE39", link=f"https://orcid.org/{ORCID_ID}",
+                        logo="orcid", style="for-the-badge"),
+              ])
+              total = len(works)
+              entries = [render_entry(i + 1 if NUMBERING == "top" else total - i, w)
+                         for i, w in enumerate(works)]
+              return f'<p align="left">{header}</p>\n\n' + "\n\n".join(entries)
+
+
+          # ------------------------------------------------------------------ main
+          def main():
+              try:
+                  works = orcid_works()
+              except Exception as e:
+                  sys.exit(f"Could not read ORCID ({e}); README left unchanged.")
+              seen, unique = set(), []
+              for w in works:
+                  key = w["doi"] or w["title"].lower()
+                  if key in seen or (w["doi"] and w["doi"] in [d.lower() for d in EXCLUDE_DOIS]):
+                      continue
+                  seen.add(key)
+                  unique.append(w)
+              if not unique:
+                  sys.exit("ORCID returned no works; README left unchanged (safety check).")
+
+              for w in unique:
+                  if w["doi"]:
+                      print(f"Fetching details: {w['doi']}")
+                      add_crossref(w)
+              unique.sort(key=lambda w: w["date"], reverse=True)
+
+              with open(README, encoding="utf-8") as f:
+                  text = f.read()
+              start, end = "<!-- PUBLICATIONS:START -->", "<!-- PUBLICATIONS:END -->"
+              if start not in text or end not in text:
+                  # First run: put the markers under the "Publications" heading, replacing the
+                  # hand-written quote block (lines starting with ">") that follows it.
+                  lines = text.split("\n")
+                  h = next((i for i, l in enumerate(lines)
+                            if re.match(r"^#{1,6}\s.*publications", l, re.I)), None)
+                  if h is None:
+                      sys.exit(f"No '## Publications' heading found in {README}. "
+                               f"Add one (or the markers {start} / {end}) where the list should go.")
+                  j = h + 1
+                  while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith(">")):
+                      j += 1
+                  lines[h + 1:j] = ["", start, end, ""]
+                  text = "\n".join(lines)
+              block = f"{start}\n{render(unique)}\n{end}"
+              new = re.sub(re.escape(start) + r".*?" + re.escape(end), lambda _: block, text, flags=re.S)
+              with open(README, encoding="utf-8") as f:
+                  original = f.read()
+              if new != original:
+                  with open(README, "w", encoding="utf-8") as f:
+                      f.write(new)
+                  print(f"README updated with {len(unique)} publication(s).")
+              else:
+                  print("No changes.")
+
+
+          if __name__ == "__main__":
+              main()
+          PY
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "Publications already up to date."
+          else
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "📄 Update publications from ORCID"
+            git push
+          fi
 ### 🎤 Talks & Posters
 
 | Date | Event | Type |
