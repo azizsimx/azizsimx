@@ -7,7 +7,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://azizsimx.github.io/" title="Website — azizsimx.github.io"><img src="https://api.iconify.design/mdi/earth.svg?color=%237C3AED" alt="Website" height="41"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://azizsimx.github.io/" title="Website — azizsimx.github.io"><img src="https://api.iconify.design/mdi/earth.svg?color=%237C3AED&width=41&height=41" alt="Website" width="41" height="41"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/abdul-aziz-mandal-804a48206" title="LinkedIn"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://orcid.org/0009-0007-1778-5261" title="ORCID — 0009-0007-1778-5261"><img src="https://cdn.simpleicons.org/orcid/A6CE39" alt="ORCID" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?user=kKbvQUEAAAAJ&hl=en" title="Google Scholar"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar" height="34"></a>&nbsp;&nbsp;&nbsp;
