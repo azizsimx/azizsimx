@@ -123,6 +123,8 @@ flowchart LR
 > <img src="https://img.shields.io/badge/Journal_Article-8E2DE2?style=flat-square&labelColor=1E1B4B" alt="Journal Article" /> <img src="https://img.shields.io/badge/%E2%98%85_First_Author-F59E0B?style=flat-square&labelColor=1E1B4B" alt="★ First Author" /> <img src="https://img.shields.io/badge/Year-2026-E11D48?style=flat-square&labelColor=1E1B4B" alt="Year: 2026" /> <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/DOI-10.1021%2Facs.jpcb.6c03238-2575FC?style=flat-square&labelColor=1E1B4B&logo=doi&logoColor=white" alt="DOI: 10.1021/acs.jpcb.6c03238" /></a> <img src="https://img.shields.io/badge/Citations-0-16A34A?style=flat-square&labelColor=1E1B4B" alt="Citations: 0" />
 <!-- PUBLICATIONS:END -->
 
+
+
 ### 🎤 Talks & Posters
 
 | Date | Event | Type |
