@@ -116,13 +116,24 @@ flowchart LR
     E --> F["🤖 ML<br/>DeePMD · models"]
     F -. insight .-> C
 ```
-
 <!-- ═══════════════════════════════  SOFTWARE & REPOSITORIES  ═══════════════════════════════ -->
 
 ## 🚀 Software I Built · Tools for Molecular Simulation
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://azizsimx.github.io/MD%20Protocol%20Wizard.html">
+          <img src="assets/icons/md-wizard.svg" alt="MD Protocol Wizard icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;MD Protocol Wizard
+        </a>
+      </h3>
+      <p><b>Simulation Set-up for GROMACS &amp; AMBER</b> — commands and input files for every stage, from a raw PDB through topology, solvation and ions, minimisation, NVT/NPT equilibration and production to analysis; change one setting and every command, <code>.mdp</code> and <code>mdin</code> file rewrites itself.</p>
+      <p><b>Use it for:</b> protein, protein–ligand and aggregation + inhibitor systems — matching ligand parameters to your force field, estimating wall time and trajectory size, and copying the whole pipeline as one bash script.</p>
+      <a href="https://azizsimx.github.io/MD%20Protocol%20Wizard.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open MD Protocol Wizard"></a>
+      <img src="https://img.shields.io/badge/GROMACS_%C2%B7_AMBER-ready_scripts-06b6d4?style=flat-square" alt="GROMACS and AMBER">
+      <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/MD%20Protocol%20Wizard.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=MD%20Protocol%20Wizard.html&style=flat-square&color=8b5cf6&label=updated" alt="MD Protocol Wizard last update"></a>
+    </td>
     <td width="50%" valign="top">
       <h3>
         <a href="https://azizsimx.github.io/vamd.html">
@@ -135,6 +146,8 @@ flowchart LR
       <img src="https://img.shields.io/badge/No_install-HTML_%2B_JS-06b6d4?style=flat-square" alt="No install">
       <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/vamd.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=vamd.html&style=flat-square&color=8b5cf6&label=updated" alt="VAMD last update"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>
         <a href="https://azizsimx.github.io/Scientific%20Unit%20Converter.html">
@@ -146,6 +159,18 @@ flowchart LR
       <a href="https://azizsimx.github.io/Scientific%20Unit%20Converter.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open Unit Converter"></a>
       <img src="https://img.shields.io/badge/CODATA-2018-06b6d4?style=flat-square" alt="CODATA 2018">
       <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/Scientific%20Unit%20Converter.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=Scientific%20Unit%20Converter.html&style=flat-square&color=8b5cf6&label=updated" alt="Unit Converter last update"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/azizsimx/Simulation_Methods">
+          <img src="assets/icons/simulation.svg" alt="Simulation Methods icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Simulation_Methods
+        </a>
+      </h3>
+      <p><b>Numerical Methods for Molecular Simulation</b> — 21 Jupyter notebooks: Lennard-Jones MD and Monte Carlo, the 2D Ising model, steepest descent, eigenvalue problems, Fourier transforms and vibrational spectra.</p>
+      <p><b>Use it for:</b> seeing how MD and MC engines work under the hood, step by step in Python.</p>
+      <a href="https://github.com/azizsimx/Simulation_Methods/stargazers"><img src="https://img.shields.io/github/stars/azizsimx/Simulation_Methods?style=flat-square&color=f59e0b" alt="Simulation_Methods stars"></a>
+      <a href="https://github.com/azizsimx/Simulation_Methods/network/members"><img src="https://img.shields.io/github/forks/azizsimx/Simulation_Methods?style=flat-square&color=06b6d4" alt="Simulation_Methods forks"></a>
+      <a href="https://github.com/azizsimx/Simulation_Methods"><img src="https://img.shields.io/github/last-commit/azizsimx/Simulation_Methods?style=flat-square&color=8b5cf6" alt="Simulation_Methods last commit"></a>
     </td>
   </tr>
   <tr>
@@ -174,40 +199,15 @@ flowchart LR
       <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/VIBGYOR.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=VIBGYOR.html&style=flat-square&color=8b5cf6&label=updated" alt="VIBGYOR last update"></a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/azizsimx/Simulation_Methods">
-          <img src="assets/icons/simulation.svg" alt="Simulation Methods icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Simulation_Methods
-        </a>
-      </h3>
-      <p><b>Numerical Methods for Molecular Simulation</b> — 21 Jupyter notebooks: Lennard-Jones MD and Monte Carlo, the 2D Ising model, steepest descent, eigenvalue problems, Fourier transforms and vibrational spectra.</p>
-      <p><b>Use it for:</b> seeing how MD and MC engines work under the hood, step by step in Python.</p>
-      <a href="https://github.com/azizsimx/Simulation_Methods/stargazers"><img src="https://img.shields.io/github/stars/azizsimx/Simulation_Methods?style=flat-square&color=f59e0b" alt="Simulation_Methods stars"></a>
-      <a href="https://github.com/azizsimx/Simulation_Methods/network/members"><img src="https://img.shields.io/github/forks/azizsimx/Simulation_Methods?style=flat-square&color=06b6d4" alt="Simulation_Methods forks"></a>
-      <a href="https://github.com/azizsimx/Simulation_Methods"><img src="https://img.shields.io/github/last-commit/azizsimx/Simulation_Methods?style=flat-square&color=8b5cf6" alt="Simulation_Methods last commit"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/azizsimx/IDP_pdb">
-          <img src="assets/icons/idp.svg" alt="IDP_pdb icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;IDP_pdb
-        </a>
-      </h3>
-      <p><b>Intrinsically Disordered Protein Structures</b> — 24 PDB structures of IDPs, collected for my molecular dynamics studies of peptide and protein aggregation.</p>
-      <p><b>Use it for:</b> a collected set of starting structures for simulating and comparing disordered, aggregation-prone proteins.</p>
-      <a href="https://github.com/azizsimx/IDP_pdb/stargazers"><img src="https://img.shields.io/github/stars/azizsimx/IDP_pdb?style=flat-square&color=f59e0b" alt="IDP_pdb stars"></a>
-      <a href="https://github.com/azizsimx/IDP_pdb/network/members"><img src="https://img.shields.io/github/forks/azizsimx/IDP_pdb?style=flat-square&color=06b6d4" alt="IDP_pdb forks"></a>
-      <a href="https://github.com/azizsimx/IDP_pdb"><img src="https://img.shields.io/github/last-commit/azizsimx/IDP_pdb?style=flat-square&color=8b5cf6" alt="IDP_pdb last commit"></a>
-    </td>
-  </tr>
 </table>
 
 <details>
-<summary><b>Explore More Open-Source Work (Quantum Computing · Python Teaching · Website Source)</b></summary>
+<summary><b>Explore More Open-Source Work (IDP Structures · Quantum Computing · Python Teaching · Website Source)</b></summary>
 <br/>
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
+| [**IDP_pdb**](https://github.com/azizsimx/IDP_pdb) | Protein Structures | 24 PDB structures of intrinsically disordered proteins, collected for my molecular dynamics studies of peptide and protein aggregation |
 | [**Quantum-Computing-Qiskit**](https://github.com/azizsimx/Quantum-Computing-Qiskit) | Quantum Computing | M.Sc. project *Quantum Cryptography — An IBMQ Experience*: Qiskit notebooks on quantum cryptography with IBM-Q and variational quantum regression |
 | [**Python_Tutorial**](https://github.com/azizsimx/Python_Tutorial) | Teaching | 18 notebooks from a Python quick-start to root finding, numerical differentiation and integration, matrix operations, linear regression and Monte Carlo — for students starting out |
 | [**AzizSimX.github.io**](https://github.com/azizsimx/AzizSimX.github.io) | Research Website | Source of [azizsimx.github.io](https://azizsimx.github.io/): publications, research, these web apps and curated MD tutorials |
