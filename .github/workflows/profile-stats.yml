@@ -5,6 +5,8 @@
 #  Every day (and whenever you press "Run workflow") it draws:
 #   1. the 3D contribution landscape  →  profile-3d-contrib/*.svg
 #   2. your GitHub telemetry card     →  assets/github-telemetry.svg (+ -light.svg)
+#   3. streak, languages and 31-day activity cards → assets/streak, languages,
+#      activity-graph .svg (+ -light.svg)
 #  and commits them, so the images in your README are always up to date.
 #  Uses only the built-in GITHUB_TOKEN; no API keys needed.
 #
@@ -38,7 +40,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Draw the GitHub telemetry card
+      - name: Draw the telemetry, streak, languages and activity cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
@@ -106,24 +108,33 @@ jobs:
                   more = graphql({"login": USERNAME, "cursor": page["endCursor"]})["data"]["user"]["repositories"]
                   repos += more["nodes"]; page = more["pageInfo"]
               own = [r for r in repos if not r["isFork"]]
-              langs = {}
+              langs, by_repo = {}, {}
               for r in own:
-                  for e in r["languages"]["edges"]:
+                  edges = r["languages"]["edges"]
+                  for e in edges:
                       n = e["node"]["name"]
                       langs.setdefault(n, [0, e["node"]["color"] or "#8B949E"])[0] += e["size"]
+                  if edges:                         # main language of the repo = the largest one
+                      n = edges[0]["node"]["name"]
+                      by_repo.setdefault(n, [0, edges[0]["node"]["color"] or "#8B949E"])[0] += 1
               cc = first["contributionsCollection"]
               days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
               days.sort(key=lambda d: d["date"])
               counts = [d["contributionCount"] for d in days]
               longest = run = 0
-              for c in counts:
+              long_span = cur_span = ("", "")
+              for k, c in enumerate(counts):
                   run = run + 1 if c > 0 else 0
-                  longest = max(longest, run)
+                  if run > longest:
+                      longest, long_span = run, (days[k - run + 1]["date"], days[k]["date"])
               cur, i = 0, len(counts) - 1
               if i >= 0 and counts[i] == 0:        # today not counted yet → streak still alive from yesterday
                   i -= 1
+              end = i
               while i >= 0 and counts[i] > 0:
                   cur += 1; i -= 1
+              if cur:
+                  cur_span = (days[i + 1]["date"], days[end]["date"])
               weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cc["contributionCalendar"]["weeks"]]
               return {
                   "login": first["login"], "since": first["createdAt"][:4],
@@ -134,7 +145,10 @@ jobs:
                   "repos": len(own), "stars": sum(r["stargazerCount"] for r in own), "forks": sum(r["forkCount"] for r in own),
                   "streak": cur, "longest": longest, "weeks": weeks[-52:],
                   "langs": sorted(langs.items(), key=lambda kv: -kv[1][0]),
+                  "langs_by_repo": sorted(by_repo.items(), key=lambda kv: (-kv[1][0], kv[0])),
                   "first_day": days[0]["date"] if days else "", "last_day": days[-1]["date"] if days else "",
+                  "cur_span": cur_span, "long_span": long_span,
+                  "daily": [(d["date"], d["contributionCount"]) for d in days[-31:]],
               }
 
 
@@ -241,6 +255,114 @@ jobs:
               return "\n".join(o) + "\n"
 
 
+          FONT = "Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+          MONO = "SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
+
+
+          def tx(x, y, v, size, fill, weight=400, anchor="start", fam=FONT, ls=0):
+              return (f'<text x="{x}" y="{y}" font-family="{fam}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
+                      f'text-anchor="{anchor}"' + (f' letter-spacing="{ls}"' if ls else "") + f'>{esc(v)}</text>')
+
+
+          def frame(w, h, t, title, label):
+              return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">',
+                      '<defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">'
+                      f'<stop offset="0" stop-color="#8E2DE2"/><stop offset="0.6" stop-color="#2575FC"/><stop offset="1" stop-color="{t["accent2"]}"/></linearGradient>'
+                      '<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">'
+                      f'<stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.45"/><stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient>'
+                      f'<clipPath id="c"><rect width="{w}" height="{h}" rx="16"/></clipPath></defs>',
+                      '<g clip-path="url(#c)">', f'<rect width="{w}" height="{h}" fill="{t["bg"]}"/>',
+                      f'<rect width="{w}" height="4" fill="url(#acc)"/>', tx(28, 40, title, 12, t["dim"], 700, ls=1.6)]
+
+
+          def close(w, h, t):
+              return ["</g>", f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="16" fill="none" stroke="{t["border"]}"/>', "</svg>"]
+
+
+          def nice_date(d):
+              if not d:
+                  return "—"
+              y, m, dd = d.split("-")
+              return f'{int(dd)} {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(m) - 1]} {y}'
+
+
+          def streak_card(s, t):
+              W, H = 600, 200
+              o = frame(W, H, t, "CONTRIBUTION STREAK", f'Current streak {s["streak"]} days, longest {s["longest"]} days, '
+                        f'{s["contrib"]} contributions in the last year')
+              cols = [(fmt(s["contrib"]), "Total contributions", f'{nice_date(s["first_day"])} – now', t["text"]),
+                      (f'{s["streak"]}', "Current streak",
+                       f'{nice_date(s["cur_span"][0])} – {nice_date(s["cur_span"][1])}' if s["streak"] else "start one today!", t["gold"]),
+                      (f'{s["longest"]}', "Longest streak",
+                       f'{nice_date(s["long_span"][0])} – {nice_date(s["long_span"][1])}' if s["longest"] else "—", t["accent"])]
+              for i, (big, lab, sub, col) in enumerate(cols):
+                  cx = 100 + i * 200
+                  if i:
+                      o.append(f'<line x1="{cx - 100}" y1="66" x2="{cx - 100}" y2="176" stroke="{t["border"]}"/>')
+                  if i == 1:
+                      o.append(f'<circle cx="{cx}" cy="106" r="38" fill="none" stroke="{t["gold"]}" stroke-width="4" opacity="0.9"/>')
+                      o.append(f'<circle cx="{cx}" cy="68" r="13" fill="{t["bg"]}"/>')      # gap in the ring for the flame
+                      o.append(f'<path d="M{cx},55 C{cx + 8},63 {cx + 11},70 {cx + 7},77 C{cx + 4},81 {cx - 4},81 {cx - 7},77 '
+                               f'C{cx - 10},72 {cx - 7},66 {cx - 3},62 C{cx - 3},67 {cx - 1},69 {cx + 1},70 C{cx + 2},65 {cx + 1},60 {cx},55 Z" '
+                               f'fill="{t["gold"]}"/>')
+                  o += [tx(cx, 118 if i == 1 else 116, big, 34, col, 700, "middle"),
+                        tx(cx, 164, lab, 14, t["text"], 600, "middle"),
+                        tx(cx, 184, sub, 11, t["faint"], 500, "middle")]
+              return "\n".join(o + close(W, H, t)) + "\n"
+
+
+          def langs_card(s, t, n=8):
+              W, H = 600, 200
+              items = s["langs_by_repo"][:n]
+              total = sum(v[0] for _, v in s["langs_by_repo"])
+              o = frame(W, H, t, "MAIN LANGUAGE · BY NUMBER OF REPOSITORIES", "Main language of each public repository: " +
+                        ", ".join(f"{k} {v[0]}" for k, v in items))
+              o.append(tx(W - 28, 40, f'{plural(total, "repo")} with code', 12, t["faint"], 600, "end"))
+              if not items:
+                  o.append(tx(28, 110, "No public code yet", 14, t["faint"], 500))
+              top = max((v[0] for _, v in items), default=1)
+              for i, (name, (count, color)) in enumerate(items):
+                  col, row = i % 2, i // 2
+                  x, y = 28 + col * 282, 72 + row * 32
+                  bw = 120 * count / top
+                  o += [f'<circle cx="{x + 6}" cy="{y - 4}" r="5" fill="{color}"/>',
+                        tx(x + 18, y, short(name), 13, t["text"], 600),
+                        f'<rect x="{x + 112}" y="{y - 8}" width="120" height="8" rx="4" fill="{t["grid"]}"/>',
+                        f'<rect x="{x + 112}" y="{y - 8}" width="{max(bw, 8):.1f}" height="8" rx="4" fill="{color}"/>',
+                        tx(x + 262, y, f"{count}", 12, t["dim"], 600, "end", MONO)]
+              return "\n".join(o + close(W, H, t)) + "\n"
+
+
+          def activity_card(s, t):
+              W, H = 1200, 300
+              daily = s["daily"] or [("", 0)]
+              o = frame(W, H, t, "DAILY CONTRIBUTIONS · LAST 31 DAYS", f'Daily contributions over the last {len(daily)} days, '
+                        f'{sum(c for _, c in daily)} in total')
+              o.append(tx(W - 28, 40, f'{sum(c for _, c in daily)} contributions · best day {max(c for _, c in daily)} · '
+                          f'gold = active day', 12, t["dim"], 600, "end"))
+              px, py, pw, ph = 70, 64, W - 110, H - 120
+              top = max(max(c for _, c in daily), 1)
+              step_v = max(1, -(-top // 4))
+              ymax = step_v * 4
+              for g in range(5):
+                  gy = py + ph - ph * g / 4
+                  o += [f'<line x1="{px}" y1="{gy:.1f}" x2="{px + pw}" y2="{gy:.1f}" stroke="{t["grid"]}" stroke-dasharray="3 5"/>',
+                        tx(px - 12, gy + 4, f"{step_v * g}", 11, t["faint"], 500, "end", MONO)]
+              step = pw / max(len(daily) - 1, 1)
+              pts = [(px + i * step, py + ph - ph * c / ymax) for i, (_, c) in enumerate(daily)]
+              line = " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+              o += [f'<path d="M{pts[0][0]:.1f},{py + ph} L{line} L{pts[-1][0]:.1f},{py + ph} Z" fill="url(#area)"/>',
+                    f'<path d="M{line}" fill="none" stroke="url(#acc)" stroke-width="2.5" stroke-linejoin="round"/>']
+              for i, ((d, c), (x, y)) in enumerate(zip(daily, pts)):
+                  o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{4 if c else 2.5}" fill="{t["gold"] if c else t["faint"]}"/>')
+                  if d and (i % 5 == 0 or i == len(daily) - 1):
+                      o.append(tx(x, py + ph + 24, nice_date(d)[:-5], 11, t["faint"], 500, "middle", MONO))
+              return "\n".join(o + close(W, H, t)) + "\n"
+
+
+          EXTRA = {"assets/streak": streak_card, "assets/languages": langs_card, "assets/activity-graph": activity_card}
+
+
           def main():
               if not TOKEN and not os.environ.get("TELEMETRY_FIXTURE"):
                   sys.exit("GITHUB_TOKEN is not set.")
@@ -250,6 +372,10 @@ jobs:
               for path, theme in ((OUT_DARK, "dark"), (OUT_LIGHT, "light")):
                   with open(path, "w", encoding="utf-8") as f:
                       f.write(card(stats, THEMES[theme], updated))
+              for base, draw in EXTRA.items():        # streak, languages and daily activity cards
+                  for suffix, theme in (("", "dark"), ("-light", "light")):
+                      with open(f"{base}{suffix}.svg", "w", encoding="utf-8") as f:
+                          f.write(draw(stats, THEMES[theme]))
               print(f"Telemetry: {stats['contrib']} contributions, {stats['repos']} repos, streak {stats['streak']}d")
 
 
@@ -261,7 +387,11 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib assets/github-telemetry.svg assets/github-telemetry-light.svg
+          git add profile-3d-contrib \
+                  assets/github-telemetry.svg assets/github-telemetry-light.svg \
+                  assets/streak.svg assets/streak-light.svg \
+                  assets/languages.svg assets/languages-light.svg \
+                  assets/activity-graph.svg assets/activity-graph-light.svg
           if git diff --cached --quiet; then
             echo "Profile stats already up to date."
             exit 0
