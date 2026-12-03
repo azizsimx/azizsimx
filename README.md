@@ -123,15 +123,13 @@ I'm a **Computational (Bio)Physical Chemist** and **PhD Research Scholar (Senior
 
 ### Workflow
 
-```mermaid
-flowchart LR
-    A["🧪 System setup<br/>GROMACS · Packmol"] --> B["🎯 Docking<br/>AutoDock"]
-    B --> C["⚙️ All-atom MD<br/>GROMACS · AMBER"]
-    C --> D["⛰️ Enhanced sampling<br/>PLUMED · Umbrella Sampling · MetaD"]
-    D --> E["📊 Analysis<br/>contacts · PMF · MM-PBSA"]
-    E --> F["🤖 ML<br/>DeePMD · models"]
-    F -. insight .-> C
-```
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
+  <img alt="Animated research workflow: system setup → equilibration → production MD → enhanced sampling → analysis → machine learning → mechanism and insight, which suggests the next inhibitor to test" src="assets/workflow.svg" width="100%">
+</picture>
+</div>
 <!-- ═══════════════════════════════  SOFTWARE & REPOSITORIES  ═══════════════════════════════ -->
 
 ## 🚀 Software I Built · Tools for Molecular Simulation
