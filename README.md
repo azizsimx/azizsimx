@@ -120,8 +120,6 @@ flowchart LR
 
 <!-- ═══════════════════════════════  PUBLICATIONS  ═══════════════════════════════ -->
 
-<!-- ═══════════════════════════════  PUBLICATIONS  ═══════════════════════════════ -->
-
 ## 📄 Publications
 
 <!-- PUBLICATIONS:START -->
@@ -148,17 +146,6 @@ flowchart LR
 - 🏆 **Best Poster Award** — Frontier Research in Basic Sciences, IEM Gurukul Campus (2026)
 - 🎓 **INSPIRE Fellowship (JRF)** — for doctoral research at SNBNCBS (2023)
 - ⭐ **INSPIRE Scholarship** — top 1% in the Higher Secondary Examination, West Bengal (2017)
-
-<!-- ═══════════════════════════════  PROJECTS  ═══════════════════════════════ -->
-
-## 🚀 Software I Built
-
-| App | What it does | Try it |
-| :-- | :-- | :-- |
-| **VAMD** | Visual Analysis of Molecular Dynamics: a lightweight browser-based structure & trajectory viewer | [Open ↗](https://azizsimx.github.io/vamd.html) |
-| **Figure Palette Lab** | Accessible, publication-ready colour palettes for scientific figures | [Open ↗](https://azizsimx.github.io/Palette_Lab.html) |
-| **VIBGYOR Color Studio** | Explore, create and manage colour schemes in the browser | [Open ↗](https://azizsimx.github.io/VIBGYOR.html) |
-| **[azizsimx.github.io](https://azizsimx.github.io/)** | My research website: publications, tools and curated MD tutorials | [Visit ↗](https://azizsimx.github.io/) |
 
 <!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
 
@@ -258,20 +245,6 @@ flowchart LR
     <img src="assets/divider-wave.svg" width="100%" alt=""/>
   </picture>
 </div>
-
-
-<!-- ═══════════════════════════════  REPOSITORIES  ═══════════════════════════════ -->
-
-## 📦 Open-Source Repositories
-
-| Repository | What's inside | Language |
-| :-- | :-- | :-- |
-| **[Simulation_Methods](https://github.com/azizsimx/Simulation_Methods)** | Advanced numerical methods and simulations | `Jupyter Notebook` |
-| **[IDP_pdb](https://github.com/azizsimx/IDP_pdb)** | Structures and notebooks for intrinsically disordered proteins | `Jupyter Notebook` |
-| **[Quantum-Computing-Qiskit](https://github.com/azizsimx/Quantum-Computing-Qiskit)** | M.Sc. project: *Quantum Cryptography — An IBMQ Experience* | `Qiskit` `Python` |
-| **[Python_Tutorial](https://github.com/azizsimx/Python_Tutorial)** | Python from scratch to advanced, for students starting out | `Jupyter Notebook` |
-
-<div align="center"><a href="https://github.com/azizsimx?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-6A11CB?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a></div>
 
 
 <!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
