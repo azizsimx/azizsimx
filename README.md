@@ -227,34 +227,26 @@ flowchart LR
 </div>
 
 <details>
-<summary><b>Live Streak, Languages &amp; Activity Graphs (External Real-Time Endpoints)</b></summary>
+<summary><b>Streak, Languages &amp; Daily Activity (auto-updated daily)</b></summary>
 <br/>
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=default&hide_border=true">
-  <img height="175" alt="Abdul Aziz Mandal's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img width="49%" alt="Contribution streak: total contributions, current and longest streak" src="assets/streak.svg">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&text_color=E2E8F0">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=default&hide_border=true">
-  <img height="175" alt="Most-used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&text_color=E2E8F0">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img width="49%" alt="Main language of each public repository" src="assets/languages.svg">
 </picture>
-
 <br/>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=azizsimx&theme=tokyonight&hide_border=true&background=0B1224&ring=22D3EE&fire=F59E0B&currStreakLabel=A78BFA">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=azizsimx&theme=default&hide_border=true">
-  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=azizsimx&theme=tokyonight&hide_border=true&background=0B1224&ring=22D3EE&fire=F59E0B&currStreakLabel=A78BFA">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-graph-light.svg">
+  <img width="98%" alt="Daily contributions over the last 31 days" src="assets/activity-graph.svg">
 </picture>
-
-<br/>
-
-<a href="https://github.com/azizsimx">
-  <img width="98%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=azizsimx&bg_color=0B1224&color=38bdf8&line=8b5cf6&point=f59e0b&area=true&hide_border=true">
-</a>
 
 </div>
 </details>
