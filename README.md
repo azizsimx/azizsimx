@@ -29,39 +29,40 @@
 </p>
 
 </div>
-
 <!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
 
 ## 🧬 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm a **Computational (Bio)Physical Chemist** and **PhD Research Scholar (Senior Research Fellow)** at the **S. N. Bose National Centre for Basic Sciences (SNBNCBS)**, Kolkata, working with **Prof. Ranjit Biswas**. I use **atomistic molecular dynamics (MD)** and **statistical mechanics** to understand how disease-linked **amyloid aggregation** begins — from single **aromatic amino acids** to **peptides** and **proteins** — and how **small organic molecules** and **metal ions** modulate it, especially how natural small molecules can slow or stop it. Next, I'm bringing in **machine learning** to tell aggregation and inhibition mechanisms apart and to find better inhibitors.
 
-I'm a **Research Scholar (PhD)** in Computational (Bio)Physical Chemistry at the
-**S. N. Bose National Centre for Basic Sciences (SNBNCBS)**, Kolkata.
+- **Aggregation & Inhibition:** Revealed the **mechanistic role of different functional groups** in inhibiting **tryptophan self-assembly**, comparing aromatic and non-aromatic hydroxyl-rich compounds — **first-author** paper in ***The Journal of Physical Chemistry B*** **(2026)**; related work on **tannic acid vs. polyols** presented as an **oral talk** at BOSE FEST 2026.
+- **Free Energy & Enhanced Sampling:** Mapping aggregation and binding landscapes with **umbrella sampling** and **metadynamics** (PLUMED), and building expertise in **OPES** and **ML potentials (DeePMD)** to reach timescales beyond conventional MD.
+- **Recognition:** 🏆 **Best Poster Award** (2026) · **DST-INSPIRE Fellowship** for doctoral research (2023) · **INSPIRE Scholarship** for ranking in the **top 1%** of the West Bengal Higher Secondary exam (2017).
+- **Open Tools:** Built **4 free browser-based tools** for researchers — **VAMD** (structure & trajectory viewer), a **Scientific Unit Converter** for MD, **VIBGYOR Color Studio** and **Figure Palette Lab** (publication-ready colour palettes) — all on [azizsimx.github.io](https://azizsimx.github.io/).
 
-My research uses **atomistic molecular dynamics** and **statistical mechanics** to understand
-molecular aggregation pathways in disease-linked peptide and protein systems, and how
-**small organic molecules** and **metal ions** modulate them. I'm expanding toward
-**machine-learning potentials** and **enhanced sampling** to reach timescales beyond conventional MD.
+<div align="center">
 
-</td>
-<td width="42%" valign="top">
+| `HS` Tapan High School | `UG` Maulana Azad College | `PG` University of Calcutta | `PhD` S. N. Bose Centre | `2026` Milestones |
+| :---: | :---: | :---: | :---: | :---: |
+| **Higher Secondary**<br/><sub>INSPIRE Scholarship · top 1% (2017)</sub> | **B.Sc. Chemistry (Hons.)**<br/><sub>Kolkata (2017–2020)</sub> | **M.Sc. Chemistry**<br/><sub>Physical Chemistry · IBMQ project (2020–2022)</sub> | **PhD · DST-INSPIRE Fellow**<br/><sub>MD of amyloid inhibition (2023–Now)</sub> | **First-author *JPCB***<br/><sub>Best Poster Award · 3 talks/posters</sub> |
 
-**🔭 Currently**
-- Inhibition of amyloid self-assembly by small molecules
-- Free-energy landscapes with Umbrella Sampling & Metadynamics
-- ML potentials (DeePMD) for biomolecular systems
+</div>
 
-**🎓 Education**
-- PhD, SNBNCBS / Jadavpur University · 2023–
-- M.Sc. Chemistry, University of Calcutta · 2022
-- B.Sc. Chemistry (Hons.), Maulana Azad College · 2020
+<details id="one-page-dossier">
+<summary><b>Open One-Page Visual Research Dossier (SNBNCBS · Research · Highlights · Timeline)</b></summary>
+<br/>
+<div align="center">
+  <img src="assets/dossier.svg" alt="Abdul Aziz Mandal — One-Page Visual Research Dossier" width="94%">
+</div>
+</details>
 
-</td>
-</tr>
-</table>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-wave.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-wave-light.svg">
+    <img src="assets/divider-wave.svg" width="100%" alt=""/>
+  </picture>
+</div>
 
 <!-- ═══════════════════════════════  RESEARCH  ═══════════════════════════════ -->
 
