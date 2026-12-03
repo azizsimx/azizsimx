@@ -117,6 +117,116 @@ flowchart LR
     F -. insight .-> C
 ```
 
+<!-- ═══════════════════════════════  SOFTWARE & REPOSITORIES  ═══════════════════════════════ -->
+
+## 🚀 Software I Built · Tools for Molecular Simulation
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://azizsimx.github.io/vamd.html">
+          <img src="assets/icons/vamd.svg" alt="VAMD icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;VAMD
+        </a>
+      </h3>
+      <p><b>Visual Analysis of Molecular Dynamics</b> — a browser-based structure &amp; trajectory viewer: fetch any PDB ID from RCSB or load PDB, SDF, MOL2 and XYZ files, shown as cartoon, ribbon, surface, stick or ball-and-stick.</p>
+      <p><b>Use it for:</b> playing multi-model PDB trajectories exported from VMD, MDAnalysis or mdtraj, measuring distances and exporting PNGs — no install.</p>
+      <a href="https://azizsimx.github.io/vamd.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open VAMD"></a>
+      <img src="https://img.shields.io/badge/No_install-HTML_%2B_JS-06b6d4?style=flat-square" alt="No install">
+      <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/vamd.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=vamd.html&style=flat-square&color=8b5cf6&label=updated" alt="VAMD last update"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://azizsimx.github.io/Scientific%20Unit%20Converter.html">
+          <img src="assets/icons/unit-converter.svg" alt="Unit Converter icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Scientific Unit Converter
+        </a>
+      </h3>
+      <p><b>Unit Conversion for Molecular Dynamics</b> — general units plus the quantities MD uses every day, with exact SI definitions and CODATA 2018 constants, including <i>k</i><sub>B</sub><i>T</i> at any temperature.</p>
+      <p><b>Use it for:</b> setting up runs — box volume for cubic, dodecahedron or truncated-octahedron boxes, how many molecules or ions give a target concentration, and ΔG° ⇄ <i>K</i><sub>d</sub>.</p>
+      <a href="https://azizsimx.github.io/Scientific%20Unit%20Converter.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open Unit Converter"></a>
+      <img src="https://img.shields.io/badge/CODATA-2018-06b6d4?style=flat-square" alt="CODATA 2018">
+      <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/Scientific%20Unit%20Converter.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=Scientific%20Unit%20Converter.html&style=flat-square&color=8b5cf6&label=updated" alt="Unit Converter last update"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://azizsimx.github.io/Palette_Lab.html">
+          <img src="assets/icons/palette-lab.svg" alt="Figure Palette Lab icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Figure Palette Lab
+        </a>
+      </h3>
+      <p><b>Colours for Manuscript Figures</b> — one colour per data series, checked for normal and colour-blind readers (deutan, protan, tritan, grayscale), with clash fixing and viridis / cividis-style colormaps for energy and contact maps.</p>
+      <p><b>Use it for:</b> exporting a publication-ready figure as SVG or 600-dpi PNG, plus the palette as JSON or Markdown.</p>
+      <a href="https://azizsimx.github.io/Palette_Lab.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open Figure Palette Lab"></a>
+      <img src="https://img.shields.io/badge/Colour--blind-safe-06b6d4?style=flat-square" alt="Colour-blind safe">
+      <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/Palette_Lab.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=Palette_Lab.html&style=flat-square&color=8b5cf6&label=updated" alt="Figure Palette Lab last update"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://azizsimx.github.io/VIBGYOR.html">
+          <img src="assets/icons/vibgyor.svg" alt="VIBGYOR Color Studio icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;VIBGYOR Color Studio
+        </a>
+      </h3>
+      <p><b>Manuscript Colour Library in Rainbow Order</b> — every colour graded for contrast on white (A ≥ 4.5:1 for text and thin lines, B ≥ 3:1 for bars), with colour-blind previews (Machado <i>et al.</i>, 2009).</p>
+      <p><b>Use it for:</b> building a palette and exporting it straight to matplotlib, VMD, PyMOL, ChimeraX, CSS or JSON.</p>
+      <a href="https://azizsimx.github.io/VIBGYOR.html"><img src="https://img.shields.io/badge/Open_in_browser-%E2%86%97-7C3AED?style=flat-square" alt="Open VIBGYOR Color Studio"></a>
+      <img src="https://img.shields.io/badge/Exports-VMD_%C2%B7_PyMOL_%C2%B7_matplotlib-06b6d4?style=flat-square" alt="Exports to VMD, PyMOL and matplotlib">
+      <a href="https://github.com/azizsimx/AzizSimX.github.io/blob/main/VIBGYOR.html"><img src="https://img.shields.io/github/last-commit/azizsimx/AzizSimX.github.io?path=VIBGYOR.html&style=flat-square&color=8b5cf6&label=updated" alt="VIBGYOR last update"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/azizsimx/Simulation_Methods">
+          <img src="assets/icons/simulation.svg" alt="Simulation Methods icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Simulation_Methods
+        </a>
+      </h3>
+      <p><b>Numerical Methods for Molecular Simulation</b> — 21 Jupyter notebooks: Lennard-Jones MD and Monte Carlo, the 2D Ising model, steepest descent, eigenvalue problems, Fourier transforms and vibrational spectra.</p>
+      <p><b>Use it for:</b> seeing how MD and MC engines work under the hood, step by step in Python.</p>
+      <a href="https://github.com/azizsimx/Simulation_Methods/stargazers"><img src="https://img.shields.io/github/stars/azizsimx/Simulation_Methods?style=flat-square&color=f59e0b" alt="Simulation_Methods stars"></a>
+      <a href="https://github.com/azizsimx/Simulation_Methods/network/members"><img src="https://img.shields.io/github/forks/azizsimx/Simulation_Methods?style=flat-square&color=06b6d4" alt="Simulation_Methods forks"></a>
+      <a href="https://github.com/azizsimx/Simulation_Methods"><img src="https://img.shields.io/github/last-commit/azizsimx/Simulation_Methods?style=flat-square&color=8b5cf6" alt="Simulation_Methods last commit"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/azizsimx/IDP_pdb">
+          <img src="assets/icons/idp.svg" alt="IDP_pdb icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;IDP_pdb
+        </a>
+      </h3>
+      <p><b>Intrinsically Disordered Protein Structures</b> — 24 PDB structures of IDPs, collected for my molecular dynamics studies of peptide and protein aggregation.</p>
+      <p><b>Use it for:</b> a collected set of starting structures for simulating and comparing disordered, aggregation-prone proteins.</p>
+      <a href="https://github.com/azizsimx/IDP_pdb/stargazers"><img src="https://img.shields.io/github/stars/azizsimx/IDP_pdb?style=flat-square&color=f59e0b" alt="IDP_pdb stars"></a>
+      <a href="https://github.com/azizsimx/IDP_pdb/network/members"><img src="https://img.shields.io/github/forks/azizsimx/IDP_pdb?style=flat-square&color=06b6d4" alt="IDP_pdb forks"></a>
+      <a href="https://github.com/azizsimx/IDP_pdb"><img src="https://img.shields.io/github/last-commit/azizsimx/IDP_pdb?style=flat-square&color=8b5cf6" alt="IDP_pdb last commit"></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Explore More Open-Source Work (Quantum Computing · Python Teaching · Website Source)</b></summary>
+<br/>
+
+| Repository | Domain | Highlights |
+| :--- | :--- | :--- |
+| [**Quantum-Computing-Qiskit**](https://github.com/azizsimx/Quantum-Computing-Qiskit) | Quantum Computing | M.Sc. project *Quantum Cryptography — An IBMQ Experience*: Qiskit notebooks on quantum cryptography with IBM-Q and variational quantum regression |
+| [**Python_Tutorial**](https://github.com/azizsimx/Python_Tutorial) | Teaching | 18 notebooks from a Python quick-start to root finding, numerical differentiation and integration, matrix operations, linear regression and Monte Carlo — for students starting out |
+| [**AzizSimX.github.io**](https://github.com/azizsimx/AzizSimX.github.io) | Research Website | Source of [azizsimx.github.io](https://azizsimx.github.io/): publications, research, these web apps and curated MD tutorials |
+
+</details>
+
+<div align="center">
+  <br/>
+  <a href="https://github.com/azizsimx?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories_%E2%86%92-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore all repositories"/></a>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-wave.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-wave-light.svg">
+    <img src="assets/divider-wave.svg" width="100%" alt=""/>
+  </picture>
+</div>
+
 
 <!-- ═══════════════════════════════  PUBLICATIONS  ═══════════════════════════════ -->
 
