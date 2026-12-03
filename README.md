@@ -273,7 +273,20 @@ flowchart LR
 
 <div align="center"><a href="https://github.com/azizsimx?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-6A11CB?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a></div>
 
----
+
+<!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
+<!-- Drawn by .github/workflows/snake.yml into the "output" branch -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake.svg" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+
 
 <!-- ═══════════════════════════════  CONNECT  ═══════════════════════════════ -->
 
@@ -292,18 +305,6 @@ flowchart LR
   <a href="https://www.linkedin.com/in/abdul-aziz-mandal-804a48206" title="LinkedIn"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/abdulazizmandal/" title="X — @abdulazizmandal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="34"></picture></a>
 </p>
-
-</div>
-
-<!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
-<!-- Drawn by .github/workflows/snake.yml into the "output" branch -->
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/azizsimx/azizsimx/output/github-snake.svg" alt="Snake eating my contribution graph" />
-</picture>
 
 </div>
 
