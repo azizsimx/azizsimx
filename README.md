@@ -6,6 +6,11 @@
   <img alt="Abdul Aziz Mandal, Computational (Bio)Physical Chemistry: animated banner, a molecule morphing into a network" src="assets/banner-light.svg" width="100%">
 </picture>
 
+
+<a href="https://azizsimx.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=2575FC&center=true&vCenter=true&width=720&lines=Decoding+Life+at+the+Molecular+Level;Amyloid+Aggregation+%26+its+Inhibition;Molecular+Dynamics+%2B+Enhanced+Sampling;Machine+Learning+for+Biomolecular+Systems" alt="Typing intro" />
+</a>
+
 <p>
   <a href="mailto:abdulazizcaluniv@gmail.com" title="Email — abdulazizcaluniv@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="34"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://azizsimx.github.io/" title="Website — azizsimx.github.io"><img src="https://api.iconify.design/mdi/earth.svg?color=%237C3AED&width=41&height=41" alt="Website" width="41" height="41"></a>&nbsp;&nbsp;&nbsp;
