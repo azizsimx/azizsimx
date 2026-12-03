@@ -259,14 +259,6 @@ flowchart LR
   </picture>
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-wave.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-wave-light.svg">
-    <img src="assets/divider-wave.svg" width="100%" alt=""/>
-  </picture>
-</div>
-
 
 
 <!-- ═══════════════════════════════  GITHUB STATS  ═══════════════════════════════ -->
