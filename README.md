@@ -242,20 +242,58 @@ flowchart LR
 > <img src="https://img.shields.io/badge/Journal_Article-DDD6FE?style=flat-square" alt="Journal Article" /> <img src="https://img.shields.io/badge/%E2%98%85_First_Author-FDE68A?style=flat-square" alt="★ First Author" /> <img src="https://img.shields.io/badge/Year-2026-FBCFE8?style=flat-square&labelColor=831843" alt="Year: 2026" /> <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/DOI-10.1021%2Facs.jpcb.6c03238-BFDBFE?style=flat-square&labelColor=1E3A8A&logo=doi&logoColor=white" alt="DOI: 10.1021/acs.jpcb.6c03238" /></a> <img src="https://img.shields.io/badge/Citations-0-99F6E4?style=flat-square&labelColor=134E4A" alt="Citations: 0" />
 <!-- PUBLICATIONS:END -->
 
-
 ### 🎤 Talks & Posters
 
-| Date | Event | Type |
-| :-- | :-- | :-- |
-| Oct 2026 | Frontiers of Physical Chemistry (FPC 2026), SNBNCBS · [poster](https://azizsimx.github.io/AAM_FPC2026.pdf) | Poster |
-| Sep 2026 | Frontier Research in Basic Sciences & Development of Advanced Technologies in India, IEM Gurukul · [poster](https://azizsimx.github.io/AAM_A0_Bengali_TRP_Poster.pdf) | Poster · 🏆 **Best Poster Award** |
-| Mar 2026 | BOSE FEST 2026, SNBNCBS: *Tannic acid-mediated inhibition of tryptophan amyloid aggregation* | Oral |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><img src="assets/icons/poster.svg" alt="Poster icon" width="32" height="32" align="absmiddle"/>&nbsp;&nbsp;FPC 2026</h3>
+      <p><sub><b>30 OCT 2026 · SNBNCBS, KOLKATA</b></sub></p>
+      <p><b>Frontiers of Physical Chemistry</b> — poster on the <i>mechanistic role of different functional groups in inhibiting tryptophan self-assembly</i>, comparing aromatic and non-aromatic hydroxyl-rich compounds.</p>
+      <img src="https://img.shields.io/badge/Poster-0EA5E9?style=flat-square" alt="Poster">
+      <a href="https://azizsimx.github.io/AAM_FPC2026.pdf"><img src="https://img.shields.io/badge/View_poster-PDF-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="View FPC 2026 poster (PDF)"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><img src="assets/icons/trophy.svg" alt="Award icon" width="32" height="32" align="absmiddle"/>&nbsp;&nbsp;IEM Gurukul 2026</h3>
+      <p><sub><b>13 SEP 2026 · IEM GURUKUL CAMPUS</b></sub></p>
+      <p><b>Frontier Research in Basic Sciences &amp; Development of Advanced Technologies in India</b> — Bengali-language poster on the same work, which won the <b>Best Poster Award</b>.</p>
+      <img src="https://img.shields.io/badge/Poster-0EA5E9?style=flat-square" alt="Poster">
+      <img src="https://img.shields.io/badge/Best_Poster-Award-F59E0B?style=flat-square" alt="Best Poster Award">
+      <a href="https://azizsimx.github.io/AAM_A0_Bengali_TRP_Poster.pdf"><img src="https://img.shields.io/badge/View_poster-PDF-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="View Bengali poster (PDF)"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><img src="assets/icons/talk.svg" alt="Talk icon" width="32" height="32" align="absmiddle"/>&nbsp;&nbsp;BOSE FEST 2026</h3>
+      <p><sub><b>24 MAR 2026 · SNBNCBS, KOLKATA</b></sub></p>
+      <p><b>Oral talk</b> — <i>Molecular dynamics unravel tannic acid-mediated inhibition of tryptophan amyloid aggregation: a comparative efficacy with polyols.</i></p>
+      <img src="https://img.shields.io/badge/Oral-talk-7C3AED?style=flat-square" alt="Oral talk">
+    </td>
+  </tr>
+</table>
 
 ### 🏅 Honours
 
-- 🏆 **Best Poster Award** — Frontier Research in Basic Sciences, IEM Gurukul Campus (2026)
-- 🎓 **INSPIRE Fellowship (JRF)** — for doctoral research at SNBNCBS (2023)
-- ⭐ **INSPIRE Scholarship** — top 1% in the Higher Secondary Examination, West Bengal (2017)
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/icons/trophy.svg" alt="Trophy" width="48" height="48"/>
+      <h3>Best Poster Award</h3>
+      <img src="https://img.shields.io/badge/2026-F59E0B?style=flat-square" alt="2026">
+      <p>Frontier Research in Basic Sciences &amp; Development of Advanced Technologies in India, <b>IEM Gurukul Campus</b></p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/icons/fellowship.svg" alt="Graduation cap" width="48" height="48"/>
+      <h3>DST-INSPIRE Fellowship</h3>
+      <img src="https://img.shields.io/badge/2023-7C3AED?style=flat-square" alt="2023">
+      <p>Junior Research Fellowship (JRF) for doctoral research at <b>S. N. Bose National Centre for Basic Sciences</b></p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/icons/scholarship.svg" alt="Medal" width="48" height="48"/>
+      <h3>INSPIRE Scholarship</h3>
+      <img src="https://img.shields.io/badge/2017-0EA5E9?style=flat-square" alt="2017">
+      <p>For ranking in the <b>top 1%</b> of the Higher Secondary Examination, <b>West Bengal</b></p>
+    </td>
+  </tr>
+</table>
 
 <!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
 
