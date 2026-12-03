@@ -202,6 +202,72 @@ flowchart LR
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
 
 ---
+<!-- ═══════════════════════════════  GITHUB ACTIVITY  ═══════════════════════════════ -->
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<!-- 3D Isometric Contribution Landscape (auto-updated daily via .github/workflows/profile-stats.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg">
+  <img alt="3D isometric GitHub contribution graph of Abdul Aziz Mandal" src="profile-3d-contrib/profile-night-rainbow.svg" width="96%">
+</picture>
+
+<br/><br/>
+
+<!-- Self-Hosted GitHub Telemetry Card (auto-updated daily via .github/workflows/profile-stats.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-telemetry.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-telemetry-light.svg">
+  <img alt="GitHub telemetry: contributions, commits, repositories, stars, streaks and top languages" src="assets/github-telemetry.svg" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>Live Streak, Languages &amp; Activity Graphs (External Real-Time Endpoints)</b></summary>
+<br/>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=default&hide_border=true">
+  <img height="175" alt="Abdul Aziz Mandal's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=azizsimx&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&text_color=E2E8F0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=default&hide_border=true">
+  <img height="175" alt="Most-used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azizsimx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=22D3EE&text_color=E2E8F0">
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=azizsimx&theme=tokyonight&hide_border=true&background=0B1224&ring=22D3EE&fire=F59E0B&currStreakLabel=A78BFA">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=azizsimx&theme=default&hide_border=true">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=azizsimx&theme=tokyonight&hide_border=true&background=0B1224&ring=22D3EE&fire=F59E0B&currStreakLabel=A78BFA">
+</picture>
+
+<br/>
+
+<a href="https://github.com/azizsimx">
+  <img width="98%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=azizsimx&bg_color=0B1224&color=38bdf8&line=8b5cf6&point=f59e0b&area=true&hide_border=true">
+</a>
+
+</div>
+</details>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-wave.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-wave-light.svg">
+    <img src="assets/divider-wave.svg" width="100%" alt=""/>
+  </picture>
+</div>
+
+
 
 <!-- ═══════════════════════════════  GITHUB STATS  ═══════════════════════════════ -->
 <!-- These read your PUBLIC activity: your profile must not be set to private -->
