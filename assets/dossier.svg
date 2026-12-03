@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Abdul Aziz Mandal — one-page visual research dossier">
+<defs>
+<linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A11CB"/><stop offset="1" stop-color="#2575FC"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1324"/><stop offset="1" stop-color="#070b14"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E2DE2"/><stop offset="0.6" stop-color="#2575FC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD700"/><stop offset="1" stop-color="#FDB931"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="800" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="156" fill="url(#hdr)"/>
+<circle cx="1110" cy="20" r="120" fill="#ffffff" opacity="0.06"/><circle cx="1010" cy="150" r="70" fill="#ffffff" opacity="0.05"/>
+<text x="48" y="72" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff" text-anchor="start">Abdul Aziz Mandal</text>
+<text x="48" y="108" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#ffffff" text-anchor="start">PhD Research Scholar · Computational (Bio)Physical Chemistry</text>
+<text x="48" y="136" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#ffffff" text-anchor="start" opacity="0.9">S. N. Bose National Centre for Basic Sciences, Kolkata · with Prof. Ranjit Biswas</text>
+<text x="1152" y="52" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="2" opacity="0.85">ONE-PAGE RESEARCH DOSSIER</text>
+<text x="1152" y="136" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="end">azizsimx.github.io</text>
+<rect x="40" y="180" width="540" height="260" rx="16" fill="#111a30" stroke="#24304d"/>
+<text x="64" y="214" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8ea2c8" text-anchor="start" letter-spacing="2">THE QUESTION</text>
+<text x="64" y="250" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" text-anchor="start">How does amyloid aggregation begin —</text>
+<text x="64" y="278" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" text-anchor="start">and how can small molecules stop it?</text>
+<circle cx="96" cy="332" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="138" cy="322" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="164" cy="360" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="110" cy="376" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="144" cy="388" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<line x1="186" y1="356" x2="228" y2="356" stroke="#5b6b8f" stroke-width="2"/><polygon points="236,356 226,350 226,362" fill="#5b6b8f"/>
+<circle cx="270" cy="337" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="289" cy="337" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="308" cy="337" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="279" cy="356" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="298" cy="356" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="317" cy="356" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="270" cy="375" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="289" cy="375" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="308" cy="375" r="9" fill="#a855f7" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<line x1="340" y1="356" x2="382" y2="356" stroke="#5b6b8f" stroke-width="2"/><polygon points="390,356 380,350 380,362" fill="#5b6b8f"/>
+<circle cx="440" cy="334" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="492" cy="330" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="444" cy="380" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<circle cx="498" cy="378" r="9" fill="#7c8cff" fill-opacity="0.9" stroke="#c7d2fe" stroke-width="1.2"/>
+<polygon points="475.8,336.5 468.0,341.0 460.2,336.5 460.2,327.5 468.0,323.0 475.8,327.5" fill="url(#gold)" stroke="#fff3c4" stroke-width="1.2"/>
+<polygon points="477.8,360.5 470.0,365.0 462.2,360.5 462.2,351.5 470.0,347.0 477.8,351.5" fill="url(#gold)" stroke="#fff3c4" stroke-width="1.2"/>
+<polygon points="473.8,386.5 466.0,391.0 458.2,386.5 458.2,377.5 466.0,373.0 473.8,377.5" fill="url(#gold)" stroke="#fff3c4" stroke-width="1.2"/>
+<polygon points="513.8,358.5 506.0,363.0 498.2,358.5 498.2,349.5 506.0,345.0 513.8,349.5" fill="url(#gold)" stroke="#fff3c4" stroke-width="1.2"/>
+<polygon points="441.8,362.5 434.0,367.0 426.2,362.5 426.2,353.5 434.0,349.0 441.8,353.5" fill="url(#gold)" stroke="#fff3c4" stroke-width="1.2"/>
+<text x="130" y="422" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#9aa7bd" text-anchor="middle">monomers</text>
+<text x="290" y="422" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#9aa7bd" text-anchor="middle">self-assembly</text>
+<text x="470" y="422" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FDB931" text-anchor="middle">+ inhibitor: blocked</text>
+<rect x="600" y="180" width="560" height="260" rx="16" fill="#111a30" stroke="#24304d"/>
+<text x="624" y="214" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8ea2c8" text-anchor="start" letter-spacing="2">HOW: ATOMS → FREE ENERGY → MECHANISM</text>
+<rect x="624" y="230" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="642" cy="248" r="4" fill="url(#line)"/>
+<text x="656" y="253" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">MD · GROMACS · AMBER</text>
+<rect x="886" y="230" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="904" cy="248" r="4" fill="url(#line)"/>
+<text x="918" y="253" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">Umbrella sampling · PMF</text>
+<rect x="624" y="274" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="642" cy="292" r="4" fill="url(#line)"/>
+<text x="656" y="297" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">Metadynamics · PLUMED</text>
+<rect x="886" y="274" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="904" cy="292" r="4" fill="url(#line)"/>
+<text x="918" y="297" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">OPES · replica exchange</text>
+<rect x="624" y="318" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="642" cy="336" r="4" fill="url(#line)"/>
+<text x="656" y="341" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">ML potentials · DeePMD</text>
+<rect x="886" y="318" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="904" cy="336" r="4" fill="url(#line)"/>
+<text x="918" y="341" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">Docking · AutoDock</text>
+<rect x="624" y="362" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="642" cy="380" r="4" fill="url(#line)"/>
+<text x="656" y="385" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">Analysis · MDAnalysis · VMD</text>
+<rect x="886" y="362" width="250" height="36" rx="18" fill="#17223d" stroke="#2f3d63"/>
+<circle cx="904" cy="380" r="4" fill="url(#line)"/>
+<text x="918" y="385" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#dbe4f5" text-anchor="start">Python · Julia · NumPy/SciPy</text>
+<text x="624" y="420" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#8ea2c8" text-anchor="start" font-style="italic">Next: machine learning to tell aggregation and inhibition mechanisms apart.</text>
+<text x="40" y="486" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8ea2c8" text-anchor="start" letter-spacing="2">HIGHLIGHTS</text>
+<rect x="40" y="500" width="268" height="122" rx="14" fill="#111a30" stroke="#24304d"/>
+<rect x="40" y="500" width="268" height="5" rx="2.5" fill="url(#line)"/>
+<text x="60" y="546" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start">J. Phys. Chem. B</text>
+<text x="60" y="576" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#c9d4ea" text-anchor="start">First-author paper · 2026</text>
+<text x="60" y="602" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="start">130(35), 8794–8804</text>
+<rect x="324" y="500" width="268" height="122" rx="14" fill="#111a30" stroke="#24304d"/>
+<rect x="324" y="500" width="268" height="5" rx="2.5" fill="url(#gold)"/>
+<text x="344" y="546" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FDB931" text-anchor="start">Best Poster Award</text>
+<text x="344" y="576" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#c9d4ea" text-anchor="start">Sep 2026 · IEM Gurukul Campus</text>
+<text x="344" y="602" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="start">Frontier Research in Basic Sciences</text>
+<rect x="608" y="500" width="268" height="122" rx="14" fill="#111a30" stroke="#24304d"/>
+<rect x="608" y="500" width="268" height="5" rx="2.5" fill="url(#line)"/>
+<text x="628" y="546" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start">Oral Talk</text>
+<text x="628" y="576" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#c9d4ea" text-anchor="start">BOSE FEST · Mar 2026</text>
+<text x="628" y="602" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="start">Tannic acid vs. polyols on Trp</text>
+<rect x="892" y="500" width="268" height="122" rx="14" fill="#111a30" stroke="#24304d"/>
+<rect x="892" y="500" width="268" height="5" rx="2.5" fill="url(#line)"/>
+<text x="912" y="546" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start">DST-INSPIRE</text>
+<text x="912" y="576" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#c9d4ea" text-anchor="start">Fellowship 2023 · Scholarship 2017</text>
+<text x="912" y="602" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="start">Top 1% · WB Higher Secondary</text>
+<text x="40" y="652" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8ea2c8" text-anchor="start" letter-spacing="2">TIMELINE</text>
+<line x1="80" y1="702" x2="1120" y2="702" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="120" cy="702" r="9" fill="#070b14" stroke="#7c8cff" stroke-width="3"/>
+<text x="120" y="686" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#a5b4fc" text-anchor="middle">2017</text>
+<text x="120" y="730" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">Higher Secondary</text>
+<text x="120" y="749" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="middle">INSPIRE Scholarship</text>
+<circle cx="360" cy="702" r="9" fill="#070b14" stroke="#7c8cff" stroke-width="3"/>
+<text x="360" y="686" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#a5b4fc" text-anchor="middle">2017–20</text>
+<text x="360" y="730" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">B.Sc. Chemistry (Hons.)</text>
+<text x="360" y="749" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="middle">Maulana Azad College</text>
+<circle cx="600" cy="702" r="9" fill="#070b14" stroke="#7c8cff" stroke-width="3"/>
+<text x="600" y="686" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#a5b4fc" text-anchor="middle">2020–22</text>
+<text x="600" y="730" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">M.Sc. Chemistry</text>
+<text x="600" y="749" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="middle">University of Calcutta</text>
+<circle cx="840" cy="702" r="9" fill="#070b14" stroke="#7c8cff" stroke-width="3"/>
+<text x="840" y="686" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#a5b4fc" text-anchor="middle">2023–</text>
+<text x="840" y="730" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">PhD · DST-INSPIRE</text>
+<text x="840" y="749" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="middle">S. N. Bose Centre</text>
+<circle cx="1080" cy="702" r="9" fill="#070b14" stroke="#FDB931" stroke-width="3"/>
+<text x="1080" y="686" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#FDB931" text-anchor="middle">2026</text>
+<text x="1080" y="730" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">First-author JPCB</text>
+<text x="1080" y="749" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8ea2c8" text-anchor="middle">Best Poster Award</text>
+<line x1="40" y1="766" x2="1160" y2="766" stroke="#1c2742"/>
+<text x="40" y="788" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#9aa7bd" text-anchor="start">Open tools: VAMD · Scientific Unit Converter · VIBGYOR Color Studio · Figure Palette Lab</text>
+<text x="1160" y="788" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="500" fill="#9aa7bd" text-anchor="end">ORCID 0009-0007-1778-5261 · github.com/AzizSimX</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="799" rx="24" fill="none" stroke="#24304d"/>
+</svg>
