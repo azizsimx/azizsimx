@@ -259,6 +259,39 @@ flowchart LR
   </picture>
 </div>
 
+<details>
+<summary><b>Streak, Languages &amp; Daily Activity (auto-updated daily)</b></summary>
+<br/>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img width="49%" alt="Contribution streak: total contributions, current and longest streak" src="assets/streak.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img width="49%" alt="Main language of each public repository" src="assets/languages.svg">
+</picture>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-graph-light.svg">
+  <img width="98%" alt="Daily contributions over the last 31 days" src="assets/activity-graph.svg">
+</picture>
+
+</div>
+</details>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-wave.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-wave-light.svg">
+    <img src="assets/divider-wave.svg" width="100%" alt=""/>
+  </picture>
+</div>
+
 
 
 <!-- ═══════════════════════════════  GITHUB STATS  ═══════════════════════════════ -->
