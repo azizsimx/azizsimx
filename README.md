@@ -69,40 +69,56 @@ I'm a **Computational (Bio)Physical Chemist** and **PhD Research Scholar (Senior
 ## 🔬 Research Themes
 
 <table>
-<tr>
-<td width="33%" valign="top" align="center">
-<h3>🧫</h3>
-<b>Amyloid Aggregation & Inhibition</b><br/>
-<sub>Aggregation pathways of disease-linked peptides and proteins, and their modulation by small molecules and metal ions</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>⛰️</h3>
-<b>Enhanced Sampling & Free Energy</b><br/>
-<sub>Metadynamics, replica exchange, umbrella sampling and MBAR for free-energy landscapes</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🤖</h3>
-<b>Machine Learning</b><br/>
-<sub>ML-based molecular potentials and data-driven approaches for complex biological systems</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-<h3>💧</h3>
-<b>Solvation & Hydration</b><br/>
-<sub>How water structure and dynamics shape stability, aggregation and molecular recognition</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>💊</h3>
-<b>Protein–Ligand Interactions</b><br/>
-<sub>Docking, MD and free-energy analysis of inhibitors binding to aggregation-prone biomolecules</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🌀</h3>
-<b>Intrinsically Disordered Proteins</b><br/>
-<sub>Conformational ensembles, intermolecular contacts and aggregation propensity of IDPs</sub>
-</td>
-</tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="assets/icons/research-amyloid.svg" alt="Amyloid aggregation icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Amyloid Aggregation &amp; Inhibition</h3>
+      <p><sub><b>MAIN FOCUS · MOLECULAR AGGREGATION</b></sub></p>
+      <p>How disease-linked <b>amyloid aggregation</b> begins — from single aromatic amino acids such as <b>tryptophan</b> to peptides and proteins — and how <b>small organic molecules</b> and <b>metal ions</b> modulate it, especially how natural small molecules such as polyphenols can slow or stop it. Studied with atomistic molecular dynamics and statistical mechanics.</p>
+      <p><b>Key result:</b> the mechanistic role of different functional groups in inhibiting tryptophan self-assembly, comparing aromatic and non-aromatic hydroxyl-rich compounds — first-author paper in <i>The Journal of Physical Chemistry B</i> (2026).</p>
+      <img src="https://img.shields.io/badge/Amyloids-7C3AED?style=flat-square" alt="Amyloids">
+      <img src="https://img.shields.io/badge/Aggregation-2563EB?style=flat-square" alt="Aggregation">
+      <img src="https://img.shields.io/badge/Inhibition-06B6D4?style=flat-square" alt="Inhibition">
+      <a href="https://doi.org/10.1021/acs.jpcb.6c03238"><img src="https://img.shields.io/badge/J._Phys._Chem._B-2026-F59E0B?style=flat-square" alt="J. Phys. Chem. B 2026"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/research-free-energy.svg" alt="Free energy icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Enhanced Sampling &amp; Free Energy</h3>
+      <p><sub><b>STATISTICAL MECHANICS</b></sub></p>
+      <p>Umbrella sampling, metadynamics and replica exchange with PLUMED, reweighted with WHAM / MBAR, to map aggregation and binding <b>free-energy landscapes</b> beyond the timescales of plain MD.</p>
+      <img src="https://img.shields.io/badge/PMF-4F46E5?style=flat-square" alt="PMF">
+      <img src="https://img.shields.io/badge/Umbrella_Sampling-7C3AED?style=flat-square" alt="Umbrella Sampling">
+      <img src="https://img.shields.io/badge/Metadynamics-2563EB?style=flat-square" alt="Metadynamics">
+      <img src="https://img.shields.io/badge/MBAR-06B6D4?style=flat-square" alt="MBAR">
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/research-ml.svg" alt="Machine learning icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Machine Learning</h3>
+      <p><sub><b>EMERGING METHODS · NOW LEARNING</b></sub></p>
+      <p>Started learning <b>machine-learning potentials</b> and <b>ML force fields</b> (e.g. DeePMD), and how ML can analyse simulation data. The goal: use ML to tell aggregation and inhibition mechanisms apart and to find better inhibitors.</p>
+      <img src="https://img.shields.io/badge/ML_Potentials-7C3AED?style=flat-square" alt="ML Potentials">
+      <img src="https://img.shields.io/badge/ML_Force_Fields-DB2777?style=flat-square" alt="ML Force Fields">
+      <img src="https://img.shields.io/badge/DeePMD-2563EB?style=flat-square" alt="DeePMD">
+      <img src="https://img.shields.io/badge/status-learning-F59E0B?style=flat-square" alt="Status: learning">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/research-solvation.svg" alt="Solvation icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Solvation &amp; Hydration</h3>
+      <p><sub><b>MOLECULAR ENVIRONMENT</b></sub></p>
+      <p>How <b>hydration structure</b>, solvent dynamics and water-mediated interactions shape biomolecular stability, aggregation pathways and small-molecule recognition.</p>
+      <img src="https://img.shields.io/badge/Hydration-2563EB?style=flat-square" alt="Hydration">
+      <img src="https://img.shields.io/badge/Solvation-0EA5E9?style=flat-square" alt="Solvation">
+      <img src="https://img.shields.io/badge/Water_Dynamics-06B6D4?style=flat-square" alt="Water Dynamics">
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/research-protein-ligand.svg" alt="Protein–ligand icon" width="36" height="36" align="absmiddle"/>&nbsp;&nbsp;Protein–Ligand Interactions</h3>
+      <p><sub><b>MOLECULAR RECOGNITION</b></sub></p>
+      <p>How inhibitors bind to <b>aggregation-prone biomolecules</b>, through molecular docking, MD, structural analysis and free-energy-based approaches.</p>
+      <img src="https://img.shields.io/badge/Binding-0F766E?style=flat-square" alt="Binding">
+      <img src="https://img.shields.io/badge/Docking-0EA5E9?style=flat-square" alt="Docking">
+      <img src="https://img.shields.io/badge/MD_Simulation-7C3AED?style=flat-square" alt="MD Simulation">
+    </td>
+  </tr>
 </table>
 
 ### Workflow
