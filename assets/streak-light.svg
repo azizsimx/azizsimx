@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-label="Current streak 4 days, longest 9 days, 777 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-label="Current streak 4 days, longest 9 days, 797 contributions in the last year">
 <defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E2DE2"/><stop offset="0.6" stop-color="#2575FC"/><stop offset="1" stop-color="#0E7490"/></linearGradient><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6D28D9" stop-opacity="0.45"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="600" height="200" rx="16"/></clipPath></defs>
 <g clip-path="url(#c)">
 <rect width="600" height="200" fill="#FFFFFF"/>
 <rect width="600" height="4" fill="url(#acc)"/>
 <text x="28" y="40" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#57606A" text-anchor="start" letter-spacing="1.6">CONTRIBUTION STREAK</text>
-<text x="100" y="116" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1F2328" text-anchor="middle">777</text>
+<text x="100" y="116" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1F2328" text-anchor="middle">797</text>
 <text x="100" y="164" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="middle">Total contributions</text>
 <text x="100" y="184" font-family="Segoe UI, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#8C959F" text-anchor="middle">30 Nov 2025 – now</text>
 <line x1="200" y1="66" x2="200" y2="176" stroke="#D0D7DE"/>
