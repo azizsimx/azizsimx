@@ -15,46 +15,46 @@
 <text x="58" y="113.0" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="end">36</text>
 <line x1="70" y1="64.0" x2="1160" y2="64.0" stroke="#1E293B" stroke-dasharray="3 5"/>
 <text x="58" y="68.0" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="end">48</text>
-<path d="M70.0,244 L70.0,244.0 L106.3,244.0 L142.7,199.0 L179.0,139.0 L215.3,236.5 L251.7,229.0 L288.0,229.0 L324.3,232.8 L360.7,240.2 L397.0,131.5 L433.3,229.0 L469.7,244.0 L506.0,244.0 L542.3,244.0 L578.7,244.0 L615.0,244.0 L651.3,229.0 L687.7,244.0 L724.0,244.0 L760.3,244.0 L796.7,244.0 L833.0,244.0 L869.3,244.0 L905.7,79.0 L942.0,232.8 L978.3,67.8 L1014.7,157.8 L1051.0,229.0 L1087.3,244.0 L1123.7,244.0 L1160.0,244.0 L1160.0,244 Z" fill="url(#area)"/>
-<path d="M70.0,244.0 L106.3,244.0 L142.7,199.0 L179.0,139.0 L215.3,236.5 L251.7,229.0 L288.0,229.0 L324.3,232.8 L360.7,240.2 L397.0,131.5 L433.3,229.0 L469.7,244.0 L506.0,244.0 L542.3,244.0 L578.7,244.0 L615.0,244.0 L651.3,229.0 L687.7,244.0 L724.0,244.0 L760.3,244.0 L796.7,244.0 L833.0,244.0 L869.3,244.0 L905.7,79.0 L942.0,232.8 L978.3,67.8 L1014.7,157.8 L1051.0,229.0 L1087.3,244.0 L1123.7,244.0 L1160.0,244.0" fill="none" stroke="url(#acc)" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M70.0,244 L70.0,244.0 L106.3,199.0 L142.7,139.0 L179.0,236.5 L215.3,229.0 L251.7,229.0 L288.0,232.8 L324.3,240.2 L360.7,131.5 L397.0,229.0 L433.3,244.0 L469.7,244.0 L506.0,244.0 L542.3,244.0 L578.7,244.0 L615.0,229.0 L651.3,244.0 L687.7,244.0 L724.0,244.0 L760.3,244.0 L796.7,244.0 L833.0,244.0 L869.3,79.0 L905.7,232.8 L942.0,67.8 L978.3,157.8 L1014.7,229.0 L1051.0,244.0 L1087.3,244.0 L1123.7,244.0 L1160.0,244.0 L1160.0,244 Z" fill="url(#area)"/>
+<path d="M70.0,244.0 L106.3,199.0 L142.7,139.0 L179.0,236.5 L215.3,229.0 L251.7,229.0 L288.0,232.8 L324.3,240.2 L360.7,131.5 L397.0,229.0 L433.3,244.0 L469.7,244.0 L506.0,244.0 L542.3,244.0 L578.7,244.0 L615.0,229.0 L651.3,244.0 L687.7,244.0 L724.0,244.0 L760.3,244.0 L796.7,244.0 L833.0,244.0 L869.3,79.0 L905.7,232.8 L942.0,67.8 L978.3,157.8 L1014.7,229.0 L1051.0,244.0 L1087.3,244.0 L1123.7,244.0 L1160.0,244.0" fill="none" stroke="url(#acc)" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="70.0" cy="244.0" r="2.5" fill="#64748B"/>
-<text x="70.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">8 Nov</text>
-<circle cx="106.3" cy="244.0" r="2.5" fill="#64748B"/>
-<circle cx="142.7" cy="199.0" r="4" fill="#F59E0B"/>
-<circle cx="179.0" cy="139.0" r="4" fill="#F59E0B"/>
-<circle cx="215.3" cy="236.5" r="4" fill="#F59E0B"/>
+<text x="70.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">9 Nov</text>
+<circle cx="106.3" cy="199.0" r="4" fill="#F59E0B"/>
+<circle cx="142.7" cy="139.0" r="4" fill="#F59E0B"/>
+<circle cx="179.0" cy="236.5" r="4" fill="#F59E0B"/>
+<circle cx="215.3" cy="229.0" r="4" fill="#F59E0B"/>
 <circle cx="251.7" cy="229.0" r="4" fill="#F59E0B"/>
-<text x="251.66666666666669" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">13 Nov</text>
-<circle cx="288.0" cy="229.0" r="4" fill="#F59E0B"/>
-<circle cx="324.3" cy="232.8" r="4" fill="#F59E0B"/>
-<circle cx="360.7" cy="240.2" r="4" fill="#F59E0B"/>
-<circle cx="397.0" cy="131.5" r="4" fill="#F59E0B"/>
-<circle cx="433.3" cy="229.0" r="4" fill="#F59E0B"/>
-<text x="433.33333333333337" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">18 Nov</text>
+<text x="251.66666666666669" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">14 Nov</text>
+<circle cx="288.0" cy="232.8" r="4" fill="#F59E0B"/>
+<circle cx="324.3" cy="240.2" r="4" fill="#F59E0B"/>
+<circle cx="360.7" cy="131.5" r="4" fill="#F59E0B"/>
+<circle cx="397.0" cy="229.0" r="4" fill="#F59E0B"/>
+<circle cx="433.3" cy="244.0" r="2.5" fill="#64748B"/>
+<text x="433.33333333333337" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">19 Nov</text>
 <circle cx="469.7" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="506.0" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="542.3" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="578.7" cy="244.0" r="2.5" fill="#64748B"/>
-<circle cx="615.0" cy="244.0" r="2.5" fill="#64748B"/>
-<text x="615.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">23 Nov</text>
-<circle cx="651.3" cy="229.0" r="4" fill="#F59E0B"/>
+<circle cx="615.0" cy="229.0" r="4" fill="#F59E0B"/>
+<text x="615.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">24 Nov</text>
+<circle cx="651.3" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="687.7" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="724.0" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="760.3" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="796.7" cy="244.0" r="2.5" fill="#64748B"/>
-<text x="796.6666666666667" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">28 Nov</text>
+<text x="796.6666666666667" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">29 Nov</text>
 <circle cx="833.0" cy="244.0" r="2.5" fill="#64748B"/>
-<circle cx="869.3" cy="244.0" r="2.5" fill="#64748B"/>
-<circle cx="905.7" cy="79.0" r="4" fill="#F59E0B"/>
-<circle cx="942.0" cy="232.8" r="4" fill="#F59E0B"/>
-<circle cx="978.3" cy="67.8" r="4" fill="#F59E0B"/>
-<text x="978.3333333333334" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">3 Dec</text>
-<circle cx="1014.7" cy="157.8" r="4" fill="#F59E0B"/>
-<circle cx="1051.0" cy="229.0" r="4" fill="#F59E0B"/>
+<circle cx="869.3" cy="79.0" r="4" fill="#F59E0B"/>
+<circle cx="905.7" cy="232.8" r="4" fill="#F59E0B"/>
+<circle cx="942.0" cy="67.8" r="4" fill="#F59E0B"/>
+<circle cx="978.3" cy="157.8" r="4" fill="#F59E0B"/>
+<text x="978.3333333333334" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">4 Dec</text>
+<circle cx="1014.7" cy="229.0" r="4" fill="#F59E0B"/>
+<circle cx="1051.0" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="1087.3" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="1123.7" cy="244.0" r="2.5" fill="#64748B"/>
 <circle cx="1160.0" cy="244.0" r="2.5" fill="#64748B"/>
-<text x="1160.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">8 Dec</text>
+<text x="1160.0" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">9 Dec</text>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#24304D"/>
 </svg>
